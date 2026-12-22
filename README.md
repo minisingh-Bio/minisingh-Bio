@@ -1,16 +1,19 @@
-## Hi there 👋
+<h2 align="center">Hi 👋, I'm Mini</h2>
+<p align="center"><b>M.Sc. Bioinformatics | B.E. Biomedical Engineering | Python & R</b></p>
 
-<!--
-**minisingh-Bio/minisingh-Bio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👩‍💻 About Me
 
-Here are some ideas to get you started:
+- 🌱 Currently learning & exploring **Bioimage Analysis**, **Single-Cell Omics**, and **Molecular Modeling**.
+- 🎓 Pursuing my **M.Sc. in Bioinformatics** at Saarland University, Germany.
+- 📫 How to reach me: [minisingh1408@gmail.com](mailto:minisingh1408@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mini-singh0814)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack
+
+- **Languages:** Python, R, MATLAB
+- **Bioinformatics & ML:** Seurat, ArchR, CellChat, PyTorch, RDKit, PyMOL
+- **Data & Visualization:** NumPy, Pandas, Matplotlib, ggplot2, Excel
+- **Engineering & Hardware:** LabVIEW, SolidWorks (CAD), Arduino
+
+
