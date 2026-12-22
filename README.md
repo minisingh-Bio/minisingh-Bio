@@ -1,4 +1,4 @@
-<h2 align="center">Hi 👋, I'm Mini</h2>
+<h2 align="center">Hi 💛 , I'm Mini</h2>
 <p align="center"><b>M.Sc. Bioinformatics | B.E. Biomedical Engineering | Python & R</b></p>
 
 ### 👩‍💻 About Me
